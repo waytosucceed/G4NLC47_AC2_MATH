@@ -1,0 +1,129 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which of the following pairs of events cannot happen simultaneously?",
+    "options": [
+      "Eating breakfast and brushing teeth",
+      "Watching TV and eating snacks",
+      "Talking and listening",
+      "Writing and thinking"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which pair shows events where if one happens, the other cannot?",
+    "options": [
+      "Studying and learning",
+      "Being in school and being on vacation at home",
+      "Eating and chewing",
+      "Standing and breathing"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which of these cannot happen at the same time?",
+    "options": [
+      "Reading a book and turning a page",
+      "Drinking water and watching TV",
+      "Switching on the fan and switching off the light",
+      "Getting on a bus and staying at home"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Jenny is a singer too. After maths class she used to assist her students in selecting songs to perform at a recital. She does not want any duplicates on the program. Gavin chooses a song, and then Heather does. Are these two events dependent or independent?",
+    "options": [
+      "Dependent",
+      "Independent"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Now it’s class election. So, Jenny asked everyone,”Is choosing a student president and then choosing a vice-president from the remaining students an independent or dependent event”?",
+    "options": [
+      "Independent",
+      "Dependent",
+      "Neither",
+      "Repetitive"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which of the following pairs are independent events?",
+    "options": [
+      "Studying hard and getting good marks",
+      "Flipping a coin and rolling a die",
+      "Eating sugar and feeling energetic",
+      "Rain and using an umbrella"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which of these is a dependent event?",
+    "options": [
+      "Tossing two coins",
+      "Drawing a card from a deck, not replacing it, and drawing again",
+      "Rolling a die twice",
+      "Choosing a shirt and wearing socks"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Jenny then observed her student’s game in leisure time.Two of her students each threw a dart at a board. She had  a confusion on whether these events are dependent or independent.Help her to get an answer.",
+    "options": [
+      "Dependent",
+      "Independent",
+      "Neither",
+      "Impossible"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Without discussing their choices, Jenne’s students, Fred and Matt, pick professions to discuss on career day. The students have the option of discussing the same profession. Are these two events dependent or independent?",
+    "options": [
+      "Dependent",
+      "Independent",
+      "Neither",
+      "Cannot explain"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "After school, Jenny went shopping. She wanted to buy some important items, but these were missing from the store. The store owner said, most of these have  been purchased by other guests. Are these two events dependent or independent?",
+    "options": [
+      "Neither",
+      "Independent",
+      "Not enough information",
+      "Dependent"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Jenny has 2 kids. They were playing marbles. Her elder kid picks a marble at random. Without putting the first marble back, she picks a second marble at random.<br><img width='20%' src='./question/2.png'>",
+    "options": [
+      "Dependent",
+      "Independent",
+      "Neither"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "<div style='display:flex'><div style='width:50%'>Jenny gave 2 boxes of chocolates to them. Which of the following shows independent events?</div><div style='width:50%'><img width='90%' src='./question/1.png'></div></div>",
+    "options": [
+      "Kids take chocolates from their own boxes.",
+      "Both of them take chocolates from the same box."
+    ],
+    "correct": 0
+  }
+]
